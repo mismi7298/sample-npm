@@ -1,4 +1,24 @@
-# Runtime / application dependencies only (no dev, test, or docs tooling)
-urllib3==2.5.0
-requests==2.32.3
-wasmtime==39.0.0
+fastapi
+uvicorn
+pydantic
+langgraph
+langchain-openai
+langchain-mistralai
+langchain-core
+python-dotenv
+httpx
+aiohttp
+# Azure Event Hub Dependencies (for KPI and Service Logging)
+azure-eventhub>=5.11.0
+azure-identity>=1.15.0
+fasttext
+
+# Azure Blob Storage
+azure-storage-blob
+azure-identity
+# Azure Event Hub Dependencies (for KPI and Service Logging)
+azure-eventhub>=5.11.0
+azure-identity>=1.15.0
+
+# Encryption Dependencies
+cryptography>=41.0.0
